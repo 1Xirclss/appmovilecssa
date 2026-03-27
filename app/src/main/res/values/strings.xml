@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Reporte_de_Trabajo</string>
+    <string name="iam_portal_url">https://accounts.zoho.com</string>
+    <string name="c_id">1000.78UC5Z68P51Z2P48MJSG1DBCDKGAXA</string>
+    <string name="c_secret">df563bebdafc8ef0f021d2e400d796b33ed7a574ca</string>
+    <string name="c_portal">operaciones_ecssa</string>
+    <string name="redir_url">zcoperacionesecssa.demohs://</string>
+</resources>
